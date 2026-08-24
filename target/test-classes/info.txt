@@ -1,0 +1,54 @@
+What was added
+ComplexUiPage.java
+
+Contains reusable methods for:
+iframe switching
+opening a new window/tab
+handling alerts
+selecting dropdown values
+uploading a file
+using the Actions class for mouse actions
+ComplexUiTest.java
+
+Demonstrates the full UI flow in one training-style test
+ExceptionHandlingTest.java
+
+Shows how to catch and verify expected Selenium exceptions such as NoSuchElementException
+BaseTest.java
+
+Central setup/teardown logic
+Launches Chrome before each test
+Takes screenshots automatically when a test fails
+ScreenShotUtil.java
+
+Saves failure screenshots under the target/screenshots folder
+log4j2.xml
+
+Configures Log4j2 logging to console and file
+demo-ui.html
+
+A local HTML page used for stable training demos
+upload-sample.txt
+
+Sample file used for the upload example
+pom.xml and testng.xml
+
+Updated dependencies and test suite registration
+How the logic works
+BaseTest starts a fresh Chrome browser for each test method.
+The page object class performs UI actions using Selenium WebDriver.
+The test class calls those page-object methods and validates the results with TestNG assertions.
+If any test fails, BaseTest captures a screenshot and logs the failure.
+Log4j2 writes useful runtime logs to the console and to a file in the target folder.
+Run it
+From your project folder, run:
+
+Full suite: mvn test
+Focused demo tests: mvn -q -Dtest='tests.ComplexUiTest,tests.ExceptionHandlingTest' test
+Verification
+I verified the new examples by running the focused Maven command above. The run completed successfully and logged:
+
+“Frame text verified: Frame content loaded”
+“New tab text verified: New window content”
+“Actions class demo completed: You have done a double click”
+“Handled expected exception” for the exception-handling test

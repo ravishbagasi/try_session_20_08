@@ -1,0 +1,3 @@
+browser: chrome
+baseUrl: https://practicetestautomation.com/practice-test-login/
+timeout: 8

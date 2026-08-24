@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Training UI Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; }
+        .box { border: 1px solid #999; padding: 12px; margin: 12px 0; }
+        iframe { width: 100%; height: 140px; }
+    </style>
+</head>
+<body>
+    <h2>Training UI Demo</h2>
+
+    <div class="box">
+        <h3>Iframe</h3>
+        <iframe id="demoFrame" srcdoc="<html><body><h1 id='frameHeading'>Frame content loaded</h1></body></html>"></iframe>
+    </div>
+
+    <div class="box">
+        <h3>Window</h3>
+        <button id="openWindowBtn">Open Window</button>
+    </div>
+
+    <div class="box">
+        <h3>Alert</h3>
+        <button id="alertBtn">Show Alert</button>
+    </div>
+
+    <div class="box">
+        <h3>Select</h3>
+        <select id="dropdown">
+            <option value="1">Red</option>
+            <option value="2">Blue</option>
+            <option value="3">Green</option>
+        </select>
+    </div>
+
+    <div class="box">
+        <h3>Upload</h3>
+        <input type="file" id="uploadInput" />
+        <div id="uploadResult"></div>
+    </div>
+
+    <div class="box">
+        <h3>Actions</h3>
+        <button id="doubleClickBtn">Double Click Me</button>
+        <div id="doubleClickMessage"></div>
+    </div>
+
+    <script>
+        document.getElementById('openWindowBtn').addEventListener('click', function () {
+            const win = window.open('', 'trainingWindow', 'width=500,height=300');
+            win.document.write('<html><body><h1 id="windowHeading">New window content</h1></body></html>');
+            win.document.close();
+        });
+
+        document.getElementById('alertBtn').addEventListener('click', function () {
+            alert('You clicked a button');
+        });
+
+        document.getElementById('uploadInput').addEventListener('change', function (event) {
+            const fileName = event.target.files[0] ? event.target.files[0].name : '';
+            document.getElementById('uploadResult').textContent = 'Uploaded: ' + fileName;
+        });
+
+        document.getElementById('doubleClickBtn').addEventListener('dblclick', function () {
+            document.getElementById('doubleClickMessage').textContent = 'You have done a double click';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-07T09:03:39 IST" name="Training Suite" finished-at="2026-08-07T09:05:10 IST" duration-ms="90649">
+    <groups>
+    </groups>
+    <test started-at="2026-08-07T09:03:39 IST" name="UI and Logging Demo" finished-at="2026-08-07T09:05:10 IST" duration-ms="90649">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:03:39 IST" name="setup" finished-at="2026-08-07T09:03:50 IST" duration-ms="10780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:03:50 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-08-07T09:03:58 IST" duration-ms="8195" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:03:58 IST" name="tearDown" finished-at="2026-08-07T09:04:01 IST" duration-ms="2585" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLogin status=SUCCESS method=LoginTest.verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@31bcf236] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:04:01 IST" name="setup" finished-at="2026-08-07T09:04:05 IST" duration-ms="3957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:04:05 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-08-07T09:04:12 IST" duration-ms="6851" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[teacher]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password789]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@31bcf236]" started-at="2026-08-07T09:04:12 IST" name="tearDown" finished-at="2026-08-07T09:04:13 IST" duration-ms="1134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLogin status=SUCCESS method=LoginTest.verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@31bcf236] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.ComplexUiTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:13 IST" name="setup" finished-at="2026-08-07T09:04:17 IST" duration-ms="3905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFrameHandling()[pri:1, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:17 IST" name="verifyFrameHandling" description="Verify iframe handling" finished-at="2026-08-07T09:04:24 IST" duration-ms="7545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFrameHandling -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:24 IST" name="tearDown" finished-at="2026-08-07T09:04:25 IST" duration-ms="814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyFrameHandling status=SUCCESS method=ComplexUiTest.verifyFrameHandling()[pri:1, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:25 IST" name="setup" finished-at="2026-08-07T09:04:28 IST" duration-ms="2636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyWindowHandling()[pri:2, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:28 IST" name="verifyWindowHandling" description="Verify multiple window handling" finished-at="2026-08-07T09:04:31 IST" duration-ms="3418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWindowHandling -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:31 IST" name="tearDown" finished-at="2026-08-07T09:04:32 IST" duration-ms="1124" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWindowHandling status=SUCCESS method=ComplexUiTest.verifyWindowHandling()[pri:2, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:32 IST" name="setup" finished-at="2026-08-07T09:04:35 IST" duration-ms="2681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAlertHandling()[pri:3, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:35 IST" name="verifyAlertHandling" description="Verify alert handling" finished-at="2026-08-07T09:04:37 IST" duration-ms="2266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAlertHandling -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:37 IST" name="tearDown" finished-at="2026-08-07T09:04:38 IST" duration-ms="851" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAlertHandling status=SUCCESS method=ComplexUiTest.verifyAlertHandling()[pri:3, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:38 IST" name="setup" finished-at="2026-08-07T09:04:41 IST" duration-ms="3081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDropdownSelection()[pri:4, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:41 IST" name="verifyDropdownSelection" description="Verify dropdown selection" finished-at="2026-08-07T09:04:43 IST" duration-ms="2252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDropdownSelection -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:43 IST" name="tearDown" finished-at="2026-08-07T09:04:44 IST" duration-ms="852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyDropdownSelection status=SUCCESS method=ComplexUiTest.verifyDropdownSelection()[pri:4, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:44 IST" name="setup" finished-at="2026-08-07T09:04:48 IST" duration-ms="3409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFileUpload()[pri:5, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:48 IST" name="verifyFileUpload" description="Verify file upload" finished-at="2026-08-07T09:04:55 IST" duration-ms="7266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFileUpload -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:55 IST" name="tearDown" finished-at="2026-08-07T09:04:56 IST" duration-ms="790" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyFileUpload status=SUCCESS method=ComplexUiTest.verifyFileUpload()[pri:5, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:56 IST" name="setup" finished-at="2026-08-07T09:04:59 IST" duration-ms="2853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDoubleClick()[pri:6, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:04:59 IST" name="verifyDoubleClick" description="Verify Actions class - Double Click" finished-at="2026-08-07T09:05:09 IST" duration-ms="10390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDoubleClick -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ComplexUiTest@2dc995f4]" started-at="2026-08-07T09:05:09 IST" name="tearDown" finished-at="2026-08-07T09:05:10 IST" duration-ms="906" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyDoubleClick status=SUCCESS method=ComplexUiTest.verifyDoubleClick()[pri:6, instance:tests.ComplexUiTest@2dc995f4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ComplexUiTest -->
+    </test> <!-- UI and Logging Demo -->
+  </suite> <!-- Training Suite -->
+</testng-results>

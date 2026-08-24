@@ -1,0 +1,14 @@
+2026-08-20 12:54:57 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:09 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:19 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:26 INFO  tests.ComplexUiTest - Frame text verified : Frame content loaded
+2026-08-20 12:55:30 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:33 INFO  tests.ComplexUiTest - Window text verified : New window content
+2026-08-20 12:55:37 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:40 INFO  tests.ComplexUiTest - Alert verified : You clicked a button
+2026-08-20 12:55:43 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:45 INFO  tests.ComplexUiTest - Dropdown value selected successfully
+2026-08-20 12:55:49 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:55:56 INFO  tests.ComplexUiTest - File uploaded : Uploaded: upload-sample.txt
+2026-08-20 12:56:00 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-20 12:56:10 INFO  tests.ComplexUiTest - Double click verified : You have done a double click

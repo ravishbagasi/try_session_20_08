@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Training Suite" parallel="methods" thread-count="1">
+	<test name="UI and Logging Demo">
+		<classes>
+			<class name="tests.LoginTest" />
+			<class name="tests.ComplexUiTest" />
+		<!--	<class name="tests.ExceptionHandlingTest" />-->
+		</classes>
+	</test>
+</suite>
