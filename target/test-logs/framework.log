@@ -1,14 +1,26 @@
-2026-08-20 12:54:57 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:09 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:19 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:26 INFO  tests.ComplexUiTest - Frame text verified : Frame content loaded
-2026-08-20 12:55:30 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:33 INFO  tests.ComplexUiTest - Window text verified : New window content
-2026-08-20 12:55:37 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:40 INFO  tests.ComplexUiTest - Alert verified : You clicked a button
-2026-08-20 12:55:43 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:45 INFO  tests.ComplexUiTest - Dropdown value selected successfully
-2026-08-20 12:55:49 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:55:56 INFO  tests.ComplexUiTest - File uploaded : Uploaded: upload-sample.txt
-2026-08-20 12:56:00 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
-2026-08-20 12:56:10 INFO  tests.ComplexUiTest - Double click verified : You have done a double click
+2026-08-24 19:17:45 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:17:52 INFO  tests.ComplexUiTest - Frame text verified : Frame content loaded
+2026-08-24 19:17:59 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:02 INFO  tests.ComplexUiTest - Window text verified : New window content
+2026-08-24 19:18:07 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:09 INFO  tests.ComplexUiTest - Alert verified : You clicked a button
+2026-08-24 19:18:13 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:15 INFO  tests.ComplexUiTest - Dropdown value selected successfully
+2026-08-24 19:18:18 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:25 INFO  tests.ComplexUiTest - File uploaded : Uploaded: upload-sample.txt
+2026-08-24 19:18:30 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:40 INFO  tests.ComplexUiTest - Double click verified : You have done a double click
+2026-08-24 19:18:45 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:18:55 WARN  tests.ExceptionHandlingTest - Handled expected exception: no such element: Unable to locate element: {"method":"css selector","selector":"#nonExistingElement"}
+  (Session info: chrome=151.0.7922.173)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.18'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7b0c0f6bfdb9ddc76cfb531175899834, findElement {value=nonExistingElement, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.173, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\RAVISH~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51697}, goog:processID: 6048, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51697/devtoo..., se:cdpVersion: 151.0.7922.173, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7b0c0f6bfdb9ddc76cfb531175899834
+2026-08-24 19:19:00 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:19:13 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:19:24 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
+2026-08-24 19:19:37 INFO  base.BaseTest - Browser launched successfully with URL https://practicetestautomation.com/practice-test-login/
