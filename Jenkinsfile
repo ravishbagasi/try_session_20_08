@@ -17,6 +17,14 @@ pipeline {
                 bat 'mvn -B test "-Dtest=tests.LoginTest,tests.LoginSuccessTest,tests.ComplexUiTest,tests.ExceptionHandlingTest,tests.FrameworkTrainingTest"'
             }
         }
+        stage('Sonar Analysis') {
+                steps {
+                   withSonarQubeEnv("Nagp_DevTestOps_Session_Sonar")
+                    {
+                        bat "mvn org.sonarsource.scanner.maven:sonar-maven-plugin:4.0.0.4121:sonar"
+                    }
+                }
+            }
     }
 
     post {
